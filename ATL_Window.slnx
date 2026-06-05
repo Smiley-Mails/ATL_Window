@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ATL_Window/ATL_Window.vcxproj" Id="ef63c363-957c-4851-9389-9792e59f5c4c" />
+</Solution>
