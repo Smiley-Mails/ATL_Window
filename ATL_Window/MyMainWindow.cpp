@@ -28,7 +28,7 @@ LRESULT CMyMainWindow::OnCreate(UINT /*uMsg*/, WPARAM /*wParam*/, LPARAM /*lPara
     m_wndEdit.SetWindowText(_T("¬ведите текст здесь..."));
 
     DWORD dwBtnStyle = WS_CHILD | WS_VISIBLE | BS_PUSHBUTTON;
-    int btnY = 260;
+    int btnY = 160;
     int btnW = 120;
     int btnH = 30;
 

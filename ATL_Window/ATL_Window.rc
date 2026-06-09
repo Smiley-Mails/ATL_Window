@@ -44,6 +44,16 @@ END
 
 #endif    // APSTUDIO_INVOKED
 
+#endif    // Russian (Russia) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
 
 /////////////////////////////////////////////////////////////////////////////
 //
@@ -52,9 +62,17 @@ END
 
 // Icon with lowest ID value placed first to ensure application icon
 // remains consistent on all systems.
-IDI_ICON1               ICON                    "C:\\Users\\Smiley\\Documents\\Visual Studio 2026\\Projects\\DllSample\\Exec\\icon.ico"
+IDI_ICON1               ICON                    "resource\\icon.ico"
 
-#endif    // Russian (Russia) resources
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// RT_MANIFEST
+//
+
+1                       RT_MANIFEST             "app.manifest"
+
+#endif    // English (United States) resources
 /////////////////////////////////////////////////////////////////////////////
 
 
